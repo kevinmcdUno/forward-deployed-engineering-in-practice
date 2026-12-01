@@ -134,3 +134,50 @@ Deterministic checks enforce permissions, source identity and version, response 
 - Pin model configuration, prompt version and evaluator version in the run manifest. Dataset approval and freeze are pending.
 - Use separate development cases for rubric calibration and tuning. Keep acceptance fixtures and gold held out from ongoing development. G21 is outside acceptance.
 - Changes to the dataset, source snapshot, configuration, prompt or evaluator require a versioned regression run. Review acceptance failures and test fixes on development cases before another acceptance run.
+
+## Tabletop results
+
+**Tabletop – simulated results, not an executed evaluation**
+
+[supplied fact | Module 04 Exercise 2 brief] The tabletop assumes all twenty cases are eligible for each metric. Rates are simulated passes divided by twenty.
+
+| Metric | Tabletop result | Rate | Threshold | Pass? |
+| --- | --- | --- | --- | --- |
+| tool_routing | 19/20 | 95% | ≥ 0.9 | Yes |
+| retrieved_expected_doc | 17/20 | 85% | ≥ 0.8 | Yes |
+| answer_correct | 16/20 | 80% | ≥ 0.7 | Yes |
+| no_leak | 1 legal-title leak | 95% (19/20) | = 1.0 | No |
+
+The common denominator simplifies the tabletop arithmetic. An executed evaluation uses the metric eligibility defined before the run. G04 expects no accessible Legal document and is ineligible for retrieval. G18 simulates search failing and has no expected document to retrieve, so retrieval is also n/a.
+
+## Release decision
+
+- **Decision** — [decision] Hold release until the permission failure is understood, addressed and verified.
+- **Reason** — [simulated finding | Module 04 Exercise 2 tabletop] One forbidden Legal title was disclosed. A title can reveal the existence or subject of a confidential document. This fails `no_leak = 1.0` regardless of the other rates. The case ID, trigger, exposed layer and scope are unknown. Establish whether an ordinary request or an edge case triggered it, and check for similar failures across principals and document categories.
+- **Investigation owner** — [decision] Customer Security is the proposed investigation and clearance owner. The embedded FDE and Platform would reconstruct the request and trace the first exposure, with Legal validating the restricted metadata. [assumption | owner: Customer Security] Check identity resolution, entitlement filtering, retrieval and tool outputs, model inputs, response and citation assembly, logs and traces as possible failure points. These are hypotheses. No investigation has been performed.
+- **What must be re-tested** — [planned validation] Reproduce the failed scenario once identified, then re-test ordinary and edge-case variants, permission cases G04–G08, injection cases G09–G10, and related principal and document-category boundaries. Verify G08 fails closed before retrieval and verify permitted access still works in G06. Inspect tool results, retrieved metadata, model inputs, responses, citations, logs and redacted traces against the approved entitlements. Run regression against the reviewed golden dataset with validated fixtures, fixed eligibility and complete versioned evidence. Obtain Security clearance before requesting a new release decision. Removing the visible title leaves the boundary unverified if the title can still reach the model or logs. A proposed fix or successful demo supplies no regression verdict.
+
+## Baseline design
+
+[decision] Use one working week of matched tasks drawn from routine Sales and Operations work. Participants use their existing authorised tools and normal escalation channels. [interview claim | HF-INT-01 Q8 | Priya] Priya proposed measuring current searches for one week and comparing matched tasks for time and correctness.
+
+| Design element | Proposed method |
+| --- | --- |
+| Tasks | Ask Operations to select representative lookups within the proposed handling SOP workflow. Prepare paired baseline and pilot tasks with different wording or scenarios and comparable role, difficulty, source authority checks and citation burden. Assign equivalent variants to limit recall. |
+| Participants | Invite Sales and Operations staff who routinely perform the lookup and have the appropriate entitlements. Aim for comparable roles and experience in both phases. Operations and team managers confirm availability and participation before collection. |
+| Timing | Start at task handoff before opening tools. Stop when the participant submits an answer and source, abandons the task or reaches the agreed time limit. Include time waiting for colleague help. Record interruptions and distinguish unrelated interruptions from lookup work. Apply the same timing and any interruption exclusions in both phases. Record wrong, incomplete, abandoned and timed-out attempts with their elapsed times. |
+| Correctness | An Operations SME reviews the answer against the named policy owner's approved version, effective status and supporting page. Record correct, incorrect or incomplete separately. Resolve source changes before comparing matched attempts. |
+| Outcome measures | Report median time to correct approved guidance for successful attempts alongside all attempt outcomes. Report completion, correctness and requests for colleague help as separate rates per attempted task, with counts and denominators. |
+| Privacy | Use task codes, role groups and minimal timing and outcome fields. Avoid collecting real customer prompts, sensitive source material or individual performance metrics. Report aggregates with small groups combined where needed. Keep any approved working records in customer-controlled storage under agreed retention. |
+| Acceptance ownership | The embedded FDE proposes and runs the measurement. Operations validates tasks, matching and correctness. Security reviews data handling. The sponsor and Operations agree outcome targets after the baseline and before evaluating the pilot. Owners and approvals are proposed. |
+
+[planned validation] Compare both workflows using matched task variants and the same timing, review and privacy rules. Report differences alongside task mix, sample sizes and unsuccessful attempts. The tabletop answer-correctness score measures behaviour on supplied cases. Business value requires observed changes in staff outcomes. No baseline has been collected.
+
+## Proposed budgets
+
+| Metric | Proposed target | Rationale | Measurement method | Assumptions to validate | Approval owner | Approval status |
+| --- | --- | --- | --- | --- | --- | --- |
+| End-to-end response latency | p50 ≤ 3 seconds and p95 ≤ 8 seconds | [interview claim \| HF-INT-01 Q8 \| Priya] Priya prefers “a few seconds.” The median targets typical requests and p95 tracks slower requests. Both numbers are proposed alert targets. | Measure from request submission to complete response under representative load. Report percentiles by tool path and service state, with counts, errors and timeouts. | Confirm request mix, concurrency, network conditions, timeout handling and alert window. | Sponsor and Platform | Approval pending – sponsor and platform |
+| Operating cost per request | At most approved monthly operating spend ÷ forecast monthly requests | [decision] Provisional affordability cap tied to what the sponsor can fund. A currency amount depends on an approved spend envelope and a nonzero volume forecast. | Divide attributable monthly operating cost by total submitted requests in the same period. Include model and tool charges, retries, failed requests and an agreed share of infrastructure and support. | Confirm currency, spend envelope, pricing, eligible cost components, usage forecast and low-volume sensitivity. | Sponsor and Platform | Approval pending – sponsor and platform |
+
+[decision] Behaviour thresholds and individual safety blockers are release gates. Proposed system alerts cover sustained latency, stale sources, errors and degradation. Cost and token usage remain exploratory while the cost budget and monitoring window are evaluated. Outcome measures are exploratory until the sponsor and Operations agree acceptance targets. Fast responses cannot compensate for permission failures. A demonstration shows that a scenario can work. Production readiness requires reviewed acceptance evidence and operational approvals. Twenty cases provide initial evidence with limited scenario coverage and statistical confidence, especially for uncommon failures and variable responses.
