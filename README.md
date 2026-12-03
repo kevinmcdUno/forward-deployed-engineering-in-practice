@@ -7,7 +7,16 @@ rights and turn discovery evidence into a pilot plan.
 
 ## Where to resume
 
-**Module 03 · Review both exercises.** The
+**Module 05, Exercise 2 — Record the Architecture Decision.** Review the
+[proposed ADR](docs/adr/0001-permission-aware-policy-pilot.md) and the
+[citation cache tabletop](docs/production-readiness-plan.md#tabletop-citation-cache-leak).
+The [exercise evidence](docs/05-from-prototype-to-production/record-the-architecture-decision.md)
+records the simulated no-go and the learner’s reflection on the choice of
+PostgreSQL. Both Module 05 exercises are ready for learner review.
+
+## Module 03
+
+**Exercise 2 — Write the Decomposition Memo.** The
 [decomposition memo](docs/decomposition-memo.md) proposes a synthetic
 comparison of improved search and permission-aware retrieval. The
 [Exercise 2 evidence](docs/03-data-and-feasibility-assessment/write-the-decomposition-memo.md)

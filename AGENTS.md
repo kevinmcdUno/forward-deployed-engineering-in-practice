@@ -37,13 +37,5 @@ and ask a few questions to check understanding.
 
 ## Where to resume
 
-Check the README for any newer progress notes and read the relevant exercise
-evidence before continuing. The starting checkpoint is Module 01, Exercise 1.
-The [engagement charter](docs/engagement-charter.md) is drafted, and the
-[exercise evidence](docs/01-the-forward-deployed-engineer-role/write-the-engagement-charter.md)
-records what was completed.
-
-Pre-booking document lookup is a candidate pilot workflow. In simulated discovery,
-ask Operations which checklist is authoritative, who maintains it and whether
-finding it slows staff down. Confirm with Security which staff can access it.
-The workflow, source, baseline and customer approvals are pending.
+Use the [README checkpoint](README.md#where-to-resume) and read the linked
+exercise evidence before continuing.
