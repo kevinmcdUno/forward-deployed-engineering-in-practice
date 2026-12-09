@@ -7,8 +7,8 @@ rights and turn discovery evidence into a pilot plan.
 
 ## Where to resume
 
-Module 07, Exercise 2 is in progress. The expansion recommendation is drafted.
-The fresh-clone consistency audit is pending.
+Module 07, Exercise 2 has a proposed expansion recommendation and a completed
+fresh-clone audit. See the [audit evidence](docs/07-handover-operations-and-expansion/recommend-evidence-led-expansion.md#fresh-clone-consistency-audit).
 
 ## Course portfolio
 

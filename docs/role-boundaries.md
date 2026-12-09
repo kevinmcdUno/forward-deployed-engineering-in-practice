@@ -47,9 +47,14 @@ with the sponsor after measuring the baseline and before evaluating the pilot.
 Operations agrees the broader reliability threshold before evaluation.
 Both targets are **Approval pending**.
 
-## Pilot scope at 50% engineering capacity
+## Historical Module 01 scenario at 50% engineering capacity
 
-Propose one authoritative pre-booking checklist and one routine lookup workflow
+[decision] This exercise used a pre-booking checklist as an early candidate.
+The current proposed pilot is one read-only lookup of the approved
+temperature-sensitive shipment handling SOP for a small authorised Sales and
+Operations cohort. See the [engagement charter](engagement-charter.md#proposed-pilot-scope-and-decision-rights).
+
+The exercise proposed one authoritative pre-booking checklist and one routine lookup workflow
 with a few participants from **both Sales and Operations**. This keeps both
 teams' perspectives in the comparison and lets the team verify access for
 both roles. Defer extra sources, wider rollout, non-essential integrations and
