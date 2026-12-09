@@ -22,7 +22,8 @@ Used `cat`, `rg --files`, `rg` and `sed` for repository review, shell here-docum
 | Rehearsal evidence | Status |
 | --- | --- |
 | Type and limitations | AI-assisted self-review across separate turns. No human peer or independent operator participated. |
-| Actual elapsed tabletop time | Unmeasured. The learner agreed that about seven minutes was a reasonable practice budget for a repeat in one sitting. This is a planning estimate, separate from production incident timing and service objectives. |
+| Actual elapsed tabletop time | Unmeasured. The walkthrough took place across separate turns. |
+| Estimated tabletop duration | [assumption \| owner: learner] About **7 minutes** for a continuous repeat. The practice budget is 1 minute for containment, 1 for evidence preservation, 2 for permission and cache checks, 1 for escalation and 2 for verification and reopening. This estimate applies to the course tabletop only. |
 | Gaps and revisions | The learner identified the correct scenario but needed prompting to select the immediate action and assistance selecting evidence to preserve. [decision] Added an immediate containment instruction and a restricted evidence checklist at the top of [Scenario 5](../runbook.md#5-suspected-permission-leak). [planned validation] Check whether an independent operator can find and follow both without prompting. |
 | Could a new operator act without the author? | Unverified. AI guidance was needed in this run. Named contacts, control locations and an independent operator rehearsal remain pending. |
 
