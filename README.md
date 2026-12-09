@@ -7,8 +7,9 @@ rights and turn discovery evidence into a pilot plan.
 
 ## Where to resume
 
-Module 07, Exercise 3 is in progress. The proposed expansion and consistency
-audit are recorded in the [Exercise 2 evidence](docs/07-handover-operations-and-expansion/recommend-evidence-led-expansion.md#fresh-clone-consistency-audit).
+Module 07 coursework is ready for course submission. See the
+[submission evidence](docs/07-handover-operations-and-expansion/prepare-and-submit-your-course-repository.md)
+and the [portfolio consistency audit](docs/07-handover-operations-and-expansion/recommend-evidence-led-expansion.md#fresh-clone-consistency-audit).
 
 ## Review from a fresh clone
 
@@ -26,6 +27,11 @@ to view the tables and Mermaid diagrams. Follow the index in module order from
 engagement scope through handover and expansion. Each evidence folder contains
 the exercise records for that module.
 
+For the current pilot, start with the [scope and decision rights](docs/engagement-charter.md#proposed-pilot-scope-and-decision-rights).
+Then read the [evaluation gates](docs/eval-plan.md#thresholds),
+[release readiness checks](docs/production-readiness-plan.md#readiness-table)
+and [handover acceptance decisions](docs/handover-pack.md#acceptance).
+
 ## Course portfolio
 
 | Module | Key artefacts and exercise evidence | Evidence folder | Module tag |
@@ -38,7 +44,5 @@ the exercise records for that module.
 | 06 · Demos, Trade-offs and Expectations | [Sponsor demo script](docs/demo-script.md), [rehearsal evidence](docs/06-demos-trade-offs-and-expectations/write-and-rehearse-the-demo.md), [limitations statement](docs/limitations-statement.md), and [scope negotiation and decision note](docs/06-demos-trade-offs-and-expectations/communicate-limits-and-negotiate-scope.md) | [Evidence folder](docs/06-demos-trade-offs-and-expectations/) | [module-06](https://github.com/kevinmcdUno/forward-deployed-engineering-in-practice/tree/module-06) |
 | 07 · Handover, Operations and Expansion | [Handover pack](docs/handover-pack.md), [operational runbook](docs/runbook.md), and [expansion recommendation](docs/expansion-recommendation.md) | [Evidence folder](docs/07-handover-operations-and-expansion/) | [module-07](https://github.com/kevinmcdUno/forward-deployed-engineering-in-practice/tree/module-07) |
 
-Tags `module-01` through `module-06` are published. The `module-07` tag is
-pending the final submission commit.
 
 See [AGENTS.md](AGENTS.md) for the mentoring workflow and repository rules.
