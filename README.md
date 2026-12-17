@@ -7,6 +7,37 @@ rights and turn discovery evidence into a pilot plan.
 
 ## Where to resume
 
+### Project Foundations & Key Concepts
+
+**Next up — Module 03, Problem Definition and Glossary.** Wait for the
+learner's next brief. Use section 6 of the discovery synthesis as a
+working problem statement. Its interpretation still needs validation.
+
+#### Module 02 — Project Discovery
+
+**Module complete.** The [Exercise 2 discovery synthesis](excercises/04-synthesise-interview-notes-into-insights/discovery-synthesis.md)
+traces four insights to nine fictional interview notes supplied by the course.
+It includes four open questions and a proposed validation plan.
+
+**Exercise 1 complete.** The [food bank discovery plan](excercises/03-plan-the-food-bank-discovery/discovery-plan.md)
+covers the stakeholder map, volunteer interviews, qualification checks,
+assumptions and evidence requests. The priority risks concern warehouse
+consistency, training record accuracy and smartphone access.
+Discovery is planned. No research has been conducted.
+
+#### Module 01 — Project Foundations
+
+**Exercise 2 complete.** The [food bank foundation plan](excercises/02-plan-the-food-bank-foundation/foundation-plan.md)
+sets out three weeks of proposed discovery, starting with volunteer scheduling.
+It includes the five priority assumptions, three opening questions for the
+director and personal reflection. The app remains a proposal.
+
+The [Exercise 1 retrospective](excercises/01-analyse-a-project-without-a-foundation/retrospective.md)
+is saved. It recommends documenting scope and agreeing changes before taking
+on additional work.
+
+### Forward-Deployed Engineering in Practice
+
 Module 07 coursework is ready for course submission. See the
 [submission evidence](docs/07-handover-operations-and-expansion/prepare-and-submit-your-course-repository.md)
 and the [portfolio consistency audit](docs/07-handover-operations-and-expansion/recommend-evidence-led-expansion.md#fresh-clone-consistency-audit).
