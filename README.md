@@ -9,9 +9,18 @@ rights and turn discovery evidence into a pilot plan.
 
 ### Project Foundations & Key Concepts
 
-**Next up — Module 03, Problem Definition and Glossary.** Wait for the
-learner's next brief. Use section 6 of the discovery synthesis as a
-working problem statement. Its interpretation still needs validation.
+#### Module 03 — Problem Definition and Project Glossary
+
+**Exercise 1 complete.** The [food bank problem definition](excercises/05-write-and-test-a-problem-definition/problem-definition.md)
+focuses on filling shifts with available volunteers. The proposed Saturday
+understaffing target of 20% or less still needs baseline validation and sponsor agreement.
+
+**Exercise 2 complete.** The [project glossary](excercises/06-build-a-project-glossary/project-glossary.md)
+records 20 working definitions and seven open business questions. Module 03 is complete.
+
+**Next up — Module 04, Domain Modelling.** Wait for the learner’s brief.
+Start with the revised problem definition and sections 4 and 11 of the glossary.
+Bookings confirm attendance commitments for shifts. Task assignments are separate.
 
 #### Module 02 — Project Discovery
 
