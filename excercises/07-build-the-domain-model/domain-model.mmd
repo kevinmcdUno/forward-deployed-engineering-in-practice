@@ -1,0 +1,75 @@
+---
+title: Food bank volunteer staffing
+config:
+  theme: base
+  themeVariables:
+    primaryColor: "#ecf6f4"
+    primaryBorderColor: "#24736b"
+    primaryTextColor: "#15324a"
+    lineColor: "#40627a"
+    fontFamily: "Arial, sans-serif"
+  class:
+    hideEmptyMembersBox: true
+---
+classDiagram
+    direction TB
+    class Warehouse {
+        name
+        address
+    }
+    class Coordinator {
+        name
+    }
+    class Shift {
+        date
+        startTime
+        endTime
+    }
+    class Slot {
+        status
+    }
+    class Volunteer {
+        name
+        contactPreference
+    }
+    class Booking {
+        status
+        bookedAt
+        cancelledAt
+    }
+    class QualificationType {
+        name
+    }
+    class Qualification {
+        issuedOn
+        expiresOn
+    }
+    class Task {
+        name
+    }
+    class TaskAssignment["Task Assignment"] {
+        assignedAt
+        status
+    }
+    class Availability {
+        availableFrom
+        availableUntil
+    }
+    class Attendance {
+        arrivedAt
+        departedAt
+    }
+    Warehouse "1" -- "0..*" Shift : hosts
+    Coordinator "1" -- "0..*" Shift : is responsible for planning
+    Shift "1" -- "0..*" Slot : has
+    Volunteer "1" -- "0..*" Booking : holds
+    Booking "0..*" -- "1" Slot : relates to
+    Volunteer "1" -- "0..*" Qualification : holds
+    Qualification "0..*" -- "1" QualificationType : is of type
+    Task "0..*" -- "0..*" QualificationType : requires
+    Volunteer "1" -- "0..*" Availability : declares
+    Volunteer "1" -- "0..*" Attendance : has
+    Attendance "0..*" -- "1" Shift : occurs during
+    TaskAssignment "0..*" -- "1" Volunteer : is allocated to
+    TaskAssignment "0..*" -- "1" Task : specifies
+    TaskAssignment "0..*" -- "1" Shift : is for
