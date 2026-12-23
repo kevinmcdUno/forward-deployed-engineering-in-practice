@@ -9,6 +9,20 @@ rights and turn discovery evidence into a pilot plan.
 
 ### Project Foundations & Key Concepts
 
+#### Module 04 — Developing Domain Model Diagrams
+
+**Exercise 1 complete.** Review the [domain model notes](excercises/07-build-the-domain-model/domain-model.md),
+[editable Mermaid source](excercises/07-build-the-domain-model/domain-model.mmd)
+and [rendered diagram](excercises/07-build-the-domain-model/domain-model.svg).
+The six business rules and glossary changes are proposals pending validation.
+
+**Exercise 2 complete.** Review the [five scenario walkthroughs](excercises/08-validate-the-model-with-scenarios/scenario-validation.md),
+[revised Mermaid source](excercises/08-validate-the-model-with-scenarios/revised-domain-model.mmd)
+and [revised diagram](excercises/08-validate-the-model-with-scenarios/revised-domain-model.svg).
+The proposed rules and open stakeholder questions are recorded alongside the model.
+
+**Module 04 complete. Next up — Module 05, Scoping.** Wait for the learner’s brief.
+
 #### Module 03 — Problem Definition and Project Glossary
 
 **Exercise 1 complete.** The [food bank problem definition](excercises/05-write-and-test-a-problem-definition/problem-definition.md)
@@ -17,10 +31,6 @@ understaffing target of 20% or less still needs baseline validation and sponsor 
 
 **Exercise 2 complete.** The [project glossary](excercises/06-build-a-project-glossary/project-glossary.md)
 records 20 working definitions and seven open business questions. Module 03 is complete.
-
-**Next up — Module 04, Domain Modelling.** Wait for the learner’s brief.
-Start with the revised problem definition and sections 4 and 11 of the glossary.
-Bookings confirm attendance commitments for shifts. Task assignments are separate.
 
 #### Module 02 — Project Discovery
 
